@@ -1,0 +1,8 @@
+tensorflow>=2.15.0
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+streamlit
+streamlit-drawable-canvas
